@@ -1,0 +1,258 @@
+{
+  "users": [
+    {
+      "id": 1,
+      "name": "ganeshkale030303",
+      "email": "ganeshkale030303@gmail.com",
+      "address": "bhummkar chowk",
+      "phone": "9284415898",
+      "city": "pune",
+      "state": "Mahārāshtra",
+      "pincode": "411046",
+      "country": "India",
+      "dateOfBirth": null,
+      "profileImage": null,
+      "isActive": true,
+      "lastLogin": null,
+      "totalOrders": 0,
+      "totalSpent": "0",
+      "preferences": null,
+      "createdAt": "2025-08-28T07:53:51.549Z",
+      "updatedAt": "2025-08-28T07:54:27.555Z",
+      "orders": [
+        {
+          "orderId": "COD_1756367678257_1beweet7a",
+          "date": "2025-08-28T07:54:38.257Z",
+          "status": "confirmed",
+          "payment": {
+            "method": "cod",
+            "status": "pending",
+            "totalAmount": "2",
+            "currency": "INR"
+          },
+          "customerInfo": {
+            "name": "ganeshkale030303",
+            "email": "ganeshkale030303@gmail.com",
+            "phone": "9284415898",
+            "address": "bhummkar chowk pune Mahārāshtra 411046"
+          },
+          "items": [
+            {
+              "productId": 2,
+              "productName": "Earrings",
+              "quantity": 2,
+              "image": "/e1.jfif"
+            }
+          ]
+        },
+        {
+          "orderId": "COD_1756367804245_o12h46cbe",
+          "date": "2025-08-28T07:56:44.245Z",
+          "status": "confirmed",
+          "payment": {
+            "method": "cod",
+            "status": "pending",
+            "totalAmount": "1",
+            "currency": "INR"
+          },
+          "customerInfo": {
+            "name": "ganeshkale030303",
+            "email": "ganeshkale030303@gmail.com",
+            "phone": "9284415898",
+            "address": "bhummkar chowk pune Mahārāshtra 411046"
+          },
+          "items": [
+            {
+              "productId": 2,
+              "productName": "Earrings",
+              "quantity": 1,
+              "image": "/e1.jfif"
+            }
+          ]
+        },
+        {
+          "orderId": "COD_1756368207671_nvdpzn3gp",
+          "date": "2025-08-28T08:03:27.671Z",
+          "status": "confirmed",
+          "payment": {
+            "method": "cod",
+            "status": "pending",
+            "totalAmount": "1",
+            "currency": "INR"
+          },
+          "customerInfo": {
+            "name": "ganeshkale5491",
+            "email": "ganeshkale030303@gmail.com",
+            "phone": "0902844158",
+            "address": " guruji chowk, purna road, nanded\n"
+          },
+          "items": [
+            {
+              "productId": 3,
+              "productName": "Heritage Bangles",
+              "quantity": 1,
+              "image": "/b1.webp"
+            }
+          ]
+        }
+      ],
+      "cart": []
+    },
+    {
+      "id": 2,
+      "name": "ganeshkale030303",
+      "email": "ganeshkale030303@gmail.com",
+      "address": null,
+      "phone": null,
+      "city": null,
+      "state": null,
+      "pincode": null,
+      "country": null,
+      "dateOfBirth": null,
+      "profileImage": null,
+      "isActive": true,
+      "lastLogin": null,
+      "totalOrders": 0,
+      "totalSpent": "0",
+      "preferences": null,
+      "createdAt": "2025-08-28T07:53:51.551Z",
+      "updatedAt": "2025-08-28T07:53:51.551Z",
+      "orders": [],
+      "cart": []
+    },
+    {
+      "id": 3,
+      "name": "ganeshkale5491",
+      "email": "ganeshkale5491@gmail.com",
+      "address": null,
+      "phone": null,
+      "city": null,
+      "state": null,
+      "pincode": null,
+      "country": null,
+      "dateOfBirth": null,
+      "profileImage": null,
+      "isActive": true,
+      "lastLogin": null,
+      "totalOrders": 0,
+      "totalSpent": "0",
+      "preferences": null,
+      "createdAt": "2025-08-28T08:03:18.726Z",
+      "updatedAt": "2025-08-28T08:03:18.726Z",
+      "orders": [],
+      "cart": []
+    },
+    {
+      "id": 4,
+      "name": "ganeshkale5491",
+      "email": "ganeshkale5491@gmail.com",
+      "address": null,
+      "phone": null,
+      "city": null,
+      "state": null,
+      "pincode": null,
+      "country": null,
+      "dateOfBirth": null,
+      "profileImage": null,
+      "isActive": true,
+      "lastLogin": null,
+      "totalOrders": 0,
+      "totalSpent": "0",
+      "preferences": null,
+      "createdAt": "2025-08-28T08:03:18.729Z",
+      "updatedAt": "2025-08-28T08:03:18.729Z",
+      "orders": [],
+      "cart": []
+    },
+    {
+      "id": 5,
+      "name": "Test User",
+      "email": "testuser@example.com",
+      "password": "$2b$12$prqHPstop0RSX/CukeEqIepfi4IIO0z0zeSg.FYvHwo2LsHAzEJT6",
+      "address": null,
+      "phone": null,
+      "city": null,
+      "state": null,
+      "pincode": null,
+      "country": null,
+      "dateOfBirth": null,
+      "profileImage": null,
+      "googleId": null,
+      "facebookId": null,
+      "provider": "local",
+      "providerId": "testuser@example.com",
+      "emailVerified": true,
+      "isActive": true,
+      "lastLogin": "2025-10-03T10:09:47.896Z",
+      "totalOrders": 0,
+      "totalSpent": "0",
+      "preferences": null,
+      "createdAt": "2025-10-03T10:09:47.897Z",
+      "updatedAt": "2025-10-03T10:09:47.897Z",
+      "orders": [],
+      "cart": []
+    },
+    {
+      "id": 6,
+      "name": "Test Auth User",
+      "email": "authtest@example.com",
+      "password": "$2b$12$OYujTLgbxxCkk0.VU1wUouMaUYytVCZpp4k1ZMtx/NF.ji69YAuIe",
+      "address": null,
+      "phone": null,
+      "city": null,
+      "state": null,
+      "pincode": null,
+      "country": null,
+      "dateOfBirth": null,
+      "profileImage": null,
+      "googleId": null,
+      "facebookId": null,
+      "provider": "local",
+      "providerId": "authtest@example.com",
+      "emailVerified": true,
+      "isActive": true,
+      "lastLogin": "2025-10-03T10:10:16.170Z",
+      "totalOrders": 0,
+      "totalSpent": "0",
+      "preferences": null,
+      "createdAt": "2025-10-03T10:10:09.481Z",
+      "updatedAt": "2025-10-03T10:10:16.170Z",
+      "orders": [],
+      "cart": []
+    },
+    {
+      "id": 7,
+      "name": "prajwal Arun kadam",
+      "email": "kadamprajwal358@gmail.com",
+      "password": "$2b$12$L0LbJY5lAjeT6oUNja8UNuTvZsnslAC.wtdjDxskzrphtOEdJW84O",
+      "address": null,
+      "phone": null,
+      "city": null,
+      "state": null,
+      "pincode": null,
+      "country": null,
+      "dateOfBirth": null,
+      "profileImage": null,
+      "googleId": null,
+      "facebookId": null,
+      "provider": "local",
+      "providerId": "kadamprajwal358@gmail.com",
+      "emailVerified": true,
+      "isActive": true,
+      "lastLogin": "2025-10-03T11:46:27.008Z",
+      "totalOrders": 0,
+      "totalSpent": "0",
+      "preferences": null,
+      "createdAt": "2025-10-03T11:46:20.550Z",
+      "updatedAt": "2025-10-03T11:46:27.008Z",
+      "orders": [],
+      "cart": []
+    }
+  ],
+  "products": [],
+  "categories": [],
+  "counters": {
+    "users": 8,
+    "products": 1
+  }
+}

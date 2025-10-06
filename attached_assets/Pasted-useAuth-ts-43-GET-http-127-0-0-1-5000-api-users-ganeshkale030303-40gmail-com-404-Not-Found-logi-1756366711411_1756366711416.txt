@@ -1,0 +1,152 @@
+useAuth.ts:43  GET http://127.0.0.1:5000/api/users/ganeshkale030303%40gmail.com 404 (Not Found)
+login @ useAuth.ts:43
+(anonymous) @ useAuth.ts:110
+commitHookEffectListMount @ react-dom.development.js:23189
+commitPassiveMountOnFiber @ react-dom.development.js:24965
+commitPassiveMountEffects_complete @ react-dom.development.js:24930
+commitPassiveMountEffects_begin @ react-dom.development.js:24917
+commitPassiveMountEffects @ react-dom.development.js:24905
+flushPassiveEffectsImpl @ react-dom.development.js:27078
+flushPassiveEffects @ react-dom.development.js:27023
+commitRootImpl @ react-dom.development.js:26974
+commitRoot @ react-dom.development.js:26721
+performSyncWorkOnRoot @ react-dom.development.js:26156
+flushSyncCallbacks @ react-dom.development.js:12042
+(anonymous) @ react-dom.development.js:25690
+useAuth.ts:43  GET http://127.0.0.1:5000/api/users/ganeshkale030303%40gmail.com 404 (Not Found)
+login @ useAuth.ts:43
+(anonymous) @ useAuth.ts:110
+commitHookEffectListMount @ react-dom.development.js:23189
+invokePassiveEffectMountInDEV @ react-dom.development.js:25193
+invokeEffectsInDev @ react-dom.development.js:27390
+commitDoubleInvokeEffectsInDEV @ react-dom.development.js:27369
+flushPassiveEffectsImpl @ react-dom.development.js:27095
+flushPassiveEffects @ react-dom.development.js:27023
+commitRootImpl @ react-dom.development.js:26974
+commitRoot @ react-dom.development.js:26721
+performSyncWorkOnRoot @ react-dom.development.js:26156
+flushSyncCallbacks @ react-dom.development.js:12042
+(anonymous) @ react-dom.development.js:25690
+checkout.js:1  POST https://lumberjack.razorpay.com/v1/track?key_id=rzp_live_N26qRnrQF5mIJI net::ERR_BLOCKED_BY_CLIENT
+call @ checkout.js:1
+(anonymous) @ checkout.js:1
+setTimeout
+defer @ checkout.js:1
+g @ checkout.js:1
+g @ checkout.js:1
+Se @ checkout.js:1
+(anonymous) @ checkout.js:1
+Promise.then
+(anonymous) @ checkout.js:1
+n @ checkout.js:1
+(anonymous) @ razorpayService.ts:223
+initiateRazorpayPayment @ razorpayService.ts:144
+await in initiateRazorpayPayment
+handleDigitalPayment @ PaymentModal.tsx:132
+onClick @ PaymentModal.tsx:449
+callCallback2 @ react-dom.development.js:4164
+invokeGuardedCallbackDev @ react-dom.development.js:4213
+invokeGuardedCallback @ react-dom.development.js:4277
+invokeGuardedCallbackAndCatchFirstError @ react-dom.development.js:4291
+executeDispatch @ react-dom.development.js:9041
+processDispatchQueueItemsInOrder @ react-dom.development.js:9073
+processDispatchQueue @ react-dom.development.js:9086
+dispatchEventsForPlugins @ react-dom.development.js:9097
+(anonymous) @ react-dom.development.js:9288
+batchedUpdates$1 @ react-dom.development.js:26179
+batchedUpdates @ react-dom.development.js:3991
+dispatchEventForPluginEventSystem @ react-dom.development.js:9287
+dispatchEventWithEnableCapturePhaseSelectiveHydrationWithoutDiscreteEventReplay @ react-dom.development.js:6465
+dispatchEvent @ react-dom.development.js:6457
+dispatchDiscreteEvent @ react-dom.development.js:6430
+checkout.js:1  POST https://lumberjack.razorpay.com/v1/track?key_id=rzp_live_N26qRnrQF5mIJI net::ERR_BLOCKED_BY_CLIENT
+I @ checkout.js:1
+A @ checkout.js:1
+(anonymous) @ checkout.js:1
+v2-entry.modern.js:1  POST https://api.razorpay.com/v2/standard_checkout/preferences?key_id=rzp_live_N26qRnrQF5mIJI&session_token=FD9BEB34CE0B7FBAAD1FDB99D2820419F5846822DC2AB437DC8A514C80A305B1DEAC1215F3249403E695E9E11ED20DA67154AC958B9D316FBC8FF3B04DD405A47FC81DE66C391B934A017E2FF9A8AF83C9826B12EB1D6FD0D70DF065CB24771FF2D4606561511BA8 400 (Bad Request)
+(anonymous) @ v2-entry.modern.js:1
+H @ v2-entry.modern.js:1
+c @ v2-entry.modern.js:1
+$ @ v2-entry.modern.js:1
+await in $
+d @ v2-entry.modern.js:1
+(anonymous) @ v2-entry.modern.js:1
+n @ v2-entry.modern.js:1
+(anonymous) @ v2-entry.modern.js:1
+  POST https://api.razorpay.com/v2/standard_checkout/preferences?key_id=rzp_live_N26qRnrQF5mIJI&session_token=FD9BEB34CE0B7FBAAD1FDB99D2820419F5846822DC2AB437DC8A514C80A305B1DEAC1215F3249403E695E9E11ED20DA67154AC958B9D316FBC8FF3B04DD405A47FC81DE66C391B934A017E2FF9A8AF83C9826B12EB1D6FD0D70DF065CB24771FF2D4606561511BA8 400 (Bad Request)
+(anonymous) @ v2-entry.modern.js:1
+H @ v2-entry.modern.js:1
+c @ v2-entry.modern.js:1
+$ @ v2-entry.modern.js:1
+await in $
+d @ v2-entry.modern.js:1
+(anonymous) @ v2-entry.modern.js:1
+n @ v2-entry.modern.js:1
+(anonymous) @ v2-entry.modern.js:1
+checkout-frame.modern.js:1  GET https://browser.sentry-cdn.com/7.64.0/bundle.min.js net::ERR_BLOCKED_BY_CLIENT
+(anonymous) @ checkout-frame.modern.js:1
+(anonymous) @ checkout-frame.modern.js:1
+(anonymous) @ checkout-frame.modern.js:1
+(anonymous) @ checkout-frame.modern.js:1
+  GET https://browser.sentry-cdn.com/7.64.0/bundle.min.js net::ERR_BLOCKED_BY_CLIENT
+(anonymous) @ checkout-frame.modern.js:1
+(anonymous) @ checkout-frame.modern.js:1
+(anonymous) @ checkout-frame.modern.js:1
+(anonymous) @ checkout-frame.modern.js:1
+v2-entry.modern.js:1  GET https://api.razorpay.com/v1/standard_checkout/preferences?key_id=rzp_live_N26qRnrQF5mIJI&session_token=FD9BEB34CE0B7FBAAD1FDB99D2820419F5846822DC2AB437DC8A514C80A305B1DEAC1215F3249403E695E9E11ED20DA67154AC958B9D316FBC8FF3B04DD405A47FC81DE66C391B934A017E2FF9A8AF83C9826B12EB1D6FD0D70DF065CB24771FF2D4606561511BA8&currency%5B0%5D=INR&qr_required=true&option_currency=INR&order_id=order_1756366683961&amount=100&personalisation=1&_%5Bpreference_source%5D=public_page&_%5Bbuild%5D=17244495439&_%5Blibrary%5D=checkoutjs&_%5Bplatform%5D=browser&_%5Bcheckout_id%5D=RAftdF6BKSvnig&_%5Brequest_index%5D=0 400 (Bad Request)
+(anonymous) @ v2-entry.modern.js:1
+H @ v2-entry.modern.js:1
+(anonymous) @ v2-entry-d4e896e5.modern.js:1
+31971 @ v2-entry-d4e896e5.modern.js:1
+i @ v2-entry.modern.js:1
+Promise.then
+C @ v2-entry.modern.js:1
+(anonymous) @ v2-entry.modern.js:1
+Promise.finally
+d @ v2-entry.modern.js:1
+(anonymous) @ v2-entry.modern.js:1
+n @ v2-entry.modern.js:1
+(anonymous) @ v2-entry.modern.js:1
+  GET https://api.razorpay.com/v1/standard_checkout/preferences?key_id=rzp_live_N26qRnrQF5mIJI&session_token=FD9BEB34CE0B7FBAAD1FDB99D2820419F5846822DC2AB437DC8A514C80A305B1DEAC1215F3249403E695E9E11ED20DA67154AC958B9D316FBC8FF3B04DD405A47FC81DE66C391B934A017E2FF9A8AF83C9826B12EB1D6FD0D70DF065CB24771FF2D4606561511BA8&currency%5B0%5D=INR&qr_required=true&option_currency=INR&order_id=order_1756366683961&amount=100&personalisation=1&_%5Bpreference_source%5D=public_page&_%5Bbuild%5D=17244495439&_%5Blibrary%5D=checkoutjs&_%5Bplatform%5D=browser&_%5Bcheckout_id%5D=RAftdF6BKSvnig&_%5Brequest_index%5D=0 400 (Bad Request)
+(anonymous) @ v2-entry.modern.js:1
+H @ v2-entry.modern.js:1
+(anonymous) @ v2-entry-d4e896e5.modern.js:1
+31971 @ v2-entry-d4e896e5.modern.js:1
+i @ v2-entry.modern.js:1
+Promise.then
+C @ v2-entry.modern.js:1
+(anonymous) @ v2-entry.modern.js:1
+Promise.finally
+d @ v2-entry.modern.js:1
+(anonymous) @ v2-entry.modern.js:1
+n @ v2-entry.modern.js:1
+(anonymous) @ v2-entry.modern.js:1
+checkout-frame.modern.js:1 Canvas2D: Multiple readback operations using getImageData are faster with the willReadFrequently attribute set to true. See: https://html.spec.whatwg.org/multipage/canvas.html#concept-canvas-will-read-frequently
+(anonymous) @ checkout-frame.modern.js:1
+l @ checkout-frame.modern.js:1
+(anonymous) @ checkout-frame.modern.js:1
+m @ checkout-frame.modern.js:1
+bN.postInit @ checkout-frame.modern.js:1
+y @ checkout-frame.modern.js:1
+y @ checkout-frame.modern.js:1
+UP @ checkout-frame.modern.js:1
+l @ checkout-frame.modern.js:1
+xu @ checkout-frame.modern.js:1
+e @ checkout-frame.modern.js:1
+ Canvas2D: Multiple readback operations using getImageData are faster with the willReadFrequently attribute set to true. See: https://html.spec.whatwg.org/multipage/canvas.html#concept-canvas-will-read-frequently
+(anonymous) @ checkout-frame.modern.js:1
+l @ checkout-frame.modern.js:1
+(anonymous) @ checkout-frame.modern.js:1
+m @ checkout-frame.modern.js:1
+bN.postInit @ checkout-frame.modern.js:1
+y @ checkout-frame.modern.js:1
+y @ checkout-frame.modern.js:1
+UP @ checkout-frame.modern.js:1
+l @ checkout-frame.modern.js:1
+xu @ checkout-frame.modern.js:1
+e @ checkout-frame.modern.js:1
+checkout.js:1 Unrecognized feature: 'otp-credentials'.
+afterClose @ checkout.js:1
+onfault @ checkout.js:1
+onmessage @ checkout.js:1
+checkout.js:1  POST https://lumberjack.razorpay.com/v1/track?key_id=rzp_live_N26qRnrQF5mIJI net::ERR_BLOCKED_BY_CLIENT

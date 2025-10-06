@@ -1,0 +1,21 @@
+Create a PostgreSQL database named "jewellery" with proper tables for a jewellery e-commerce website as described below:
+
+1. Create tables for Login/Signup, User Details, Customer Details (which fetches data from User Details), and Order Details.
+2. Define primary keys (PK) and foreign keys (FK) appropriately:
+   - User Details should be linked with Login using user ID or email.
+   - Customer Details should fetch data from User Details using email or user ID.
+   - Order Details should reference User Details through a foreign key.
+3. Include columns as per the website’s output and form fields:
+   - Login table: user_id (PK), email, password, created_at.
+   - User Details table: user_id (PK, FK), name, email, phone, address, profile_image_link, created_at, updated_at.
+   - Customer Details table: customer_id (PK), user_id (FK), name, email, phone, address, profile_image_link (same as User Details), created_at, updated_at.
+   - Order Details table: order_id (PK), user_id (FK), product_name, product_image_link, quantity, price, payment_method (e.g. COD, UPI, QR), order_status, order_date, delivery_date, shipping_address.
+4. The columns should reflect all input and output fields present on the website forms, including timestamps and image links.
+5. Ensure that the admin can view all orders and their details.
+6. Implement functionality so that when a logged-in user updates their profile information (name, email, phone, address, profile image), it automatically updates the Customer Details form and reflects immediately without refreshing the page.
+7. Ensure that data is stored and retrieved from the PostgreSQL database "jewellery" and that no JSON files are used.
+8. Use user ID or email to securely fetch and update data.
+9. Provide all necessary SQL queries and API endpoints for creating, reading, updating, and deleting data, ensuring secure access control for users and admins.
+10. Use appropriate constraints, indexes, and relations to maintain data integrity and ensure performance.
+
+Make sure the database structure is aligned with the fields visible on the website’s forms and outputs.

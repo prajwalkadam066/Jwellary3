@@ -1,0 +1,402 @@
+PS C:\Users\USER\Downloads\Jwellary19 (2)\Jwellary19> git init
+Initialized empty Git repository in C:/Users/USER/Downloads/Jwellary19 (2)/Jwellary19/.git/
+PS C:\Users\USER\Downloads\Jwellary19 (2)\Jwellary19> git add .
+PS C:\Users\USER\Downloads\Jwellary19 (2)\Jwellary19> npm install
+npm warn EBADENGINE Unsupported engine {
+npm warn EBADENGINE   package: '@neondatabase/serverless@1.0.1',
+npm warn EBADENGINE   required: { node: '>=19.0.0' },
+npm warn EBADENGINE   current: { node: 'v18.20.8', npm: '10.8.2' }
+npm warn EBADENGINE }
+npm warn EBADENGINE Unsupported engine {
+npm warn EBADENGINE   package: 'cross-env@10.1.0',
+npm warn EBADENGINE   required: { node: '>=20' },
+npm warn EBADENGINE   current: { node: 'v18.20.8', npm: '10.8.2' }
+npm warn EBADENGINE }
+npm warn EBADENGINE Unsupported engine {
+npm warn EBADENGINE   package: 'react-router@7.8.0',
+npm warn EBADENGINE   required: { node: '>=20.0.0' },
+npm warn EBADENGINE   current: { node: 'v18.20.8', npm: '10.8.2' }
+npm warn EBADENGINE }
+npm warn EBADENGINE Unsupported engine {
+npm warn EBADENGINE   package: 'react-router-dom@7.8.0',
+npm warn EBADENGINE   required: { node: '>=20.0.0' },
+npm warn EBADENGINE   current: { node: 'v18.20.8', npm: '10.8.2' }
+npm warn EBADENGINE }
+npm warn deprecated crypto@1.0.1: This package is no longer supported. It's now a built-in Node module. If you've depended on crypto, you should switch to the one that's built-in.
+npm warn deprecated @esbuild-kit/esm-loader@2.6.5: Merged into tsx: https://tsx.is
+npm warn deprecated @esbuild-kit/core-utils@3.3.2: Merged into tsx: https://tsx.is
+
+added 679 packages, and audited 680 packages in 2m
+
+82 packages are looking for funding
+  run `npm fund` for details
+
+10 vulnerabilities (3 low, 6 moderate, 1 high)
+
+To address issues that do not require attention, run:
+  npm audit fix
+
+To address all issues (including breaking changes), run:
+  npm audit fix --force
+
+Run `npm audit` for details.
+PS C:\Users\USER\Downloads\Jwellary19 (2)\Jwellary19> npm run dev
+>> 
+
+> rest-express@1.0.0 dev
+> cross-env NODE_ENV=development tsx server/index.ts
+
+ℹ️ Using JSON File Storage (in-memory). To use MySQL, set MYSQL_* environment variables.
+[dotenv@17.2.2] injecting env (0) from .env -- tip: ⚙️  override existing env vars with { override: true }
+ℹ️ MySQL not configured. Using alternative storage.
+file:///C:/Users/USER/Downloads/Jwellary19%20(2)/Jwellary19/server/jwt-utils.ts:1
+var __defProp=Object.defineProperty;var __name=(target,value)=>__defProp(target,"name",{value,configurable:true});import jwt from"jsonwebtoken";const JWT_SECRET=process.env.JWT_SECRET||process.env.SESSION_SECRET;const JWT_EXPIRES_IN=process.env.JWT_EXPIRES_IN||"7d";if(!JWT_SECRET){throw new Error("JWT_SECRET or SESSION_SECRET environment variable is required")}const SECRET=JWT_SECRET;function generateToken(payload){return jwt.sign({user_id:payload.user_id,email:payload.email},SECRET,{expiresIn:JWT_EXPIRES_IN,issuer:"jewellery-app",audience:"jewellery-app-users"})}__name(generateToken,"generateToken");function verifyToken(token){try{const decoded=jwt.verify(token,SECRET,{issuer:"jewellery-app",audience:"jewellery-app-users"});const payload={user_id:decoded.user_id,email:decoded.email,iat:decoded.iat,exp:decoded.exp};return payload}catch(error){if(error instanceof jwt.JsonWebTokenError){console.warn("JWT verification failed:",error.message)}else if(error instanceof jwt.TokenExpiredError){console.warn("JWT token expired:",error.message)}else if(error instanceof jwt.NotBeforeError){console.warn("JWT token not active yet:",error.message)}else{console.error("JWT verification error:",error)}return null}}__name(verifyToken,"verifyToken");function extractTokenFromHeader(authHeader){if(!authHeader||!authHeader.startsWith("Bearer ")){return null}const token=authHeader.substring(7);if(!token||token==="undefined"||token==="null"){return null}return token}__name(extractTokenFromHeader,"extractTokenFromHeader");function payloadToUser(payload){return{id:payload.user_id,email:payload.email}}__name(payloadToUser,"payloadToUser");function createAuthMiddleware(){return(req,res,next)=>{try{const token=extractTokenFromHeader(req.headers.authorization);if(!token){return res.status(401).json({success:false,message:"Authorization token required"})}const payload=verifyToken(token);if(!payload){return res.status(401).json({success:false,message:"Invalid or expired token"})}req.user=payloadToUser(payload);next()}catch(error){console.error("Authentication middleware error:",error);return res.status(500).json({success:false,message:"Authentication error"})}}}__name(createAuthMiddleware,"createAuthMiddleware");export{createAuthMiddleware,extractTokenFromHeader,generateToken,payloadToUser,verifyToken};
+                                                                                                                       
+                                                                                                                       
+                                                  ^
+
+Error: JWT_SECRET or SESSION_SECRET environment variable is required
+    at <anonymous> (c:\Users\USER\Downloads\Jwellary19 (2)\Jwellary19\server\jwt-utils.ts:7:9)
+    at ModuleJob.run (node:internal/modules/esm/module_job:195:25)
+    at async ModuleLoader.import (node:internal/modules/esm/loader:337:24)
+    at async loadESM (node:internal/process/esm_loader:34:7)
+    at async handleMainPromise (node:internal/modules/run_main:106:12)
+
+Node.js v18.20.8
+PS C:\Users\USER\Downloads\Jwellary19 (2)\Jwellary19> npm run dev
+>> 
+
+> rest-express@1.0.0 dev
+> cross-env NODE_ENV=development tsx server/index.ts
+
+ℹ️ Using JSON File Storage (in-memory). To use MySQL, set MYSQL_* environment variables.
+[dotenv@17.2.2] injecting env (23) from .env -- tip: 📡 auto-backup env with Radar: https://dotenvx.com/radar
+✅ MySQL database connected successfully!
+[dotenv@17.2.2] injecting env (0) from .env -- tip: 🔐 prevent building .env in docker: https://dotenvx.com/prebuild
+✅ Session store initialized with memory store
+Razorpay initialization check: {
+  keyIdExists: true,
+  keyIdPrefix: 'rzp_live',
+  secretExists: false,
+  secretLength: undefined
+}
+⚠️  Razorpay SDK not initialized - credentials missing or invalid
+node:events:495
+      throw er; // Unhandled 'error' event
+      ^
+
+Error: listen EACCES: permission denied ::1:5000
+    at __node_internal_captureLargerStackTrace (node:internal/errors:496:5)
+    at __node_internal_uvExceptionWithHostPort (node:internal/errors:593:12)
+    at Server.setupListenHandle [as _listen2] (node:net:1800:21)
+    at listenInCluster (node:net:1865:12)
+    at GetAddrInfoReqWrap.doListen [as callback] (node:net:2014:7)
+    at GetAddrInfoReqWrap.onlookup [as oncomplete] (node:dns:109:8)
+Emitted 'error' event on Server instance at:
+    at emitErrorNT (node:net:1844:8)
+    at process.processTicksAndRejections (node:internal/process/task_queues:82:21) {
+  code: 'EACCES',
+  errno: -4092,
+  syscall: 'listen',
+  address: '::1',
+  port: 5000
+}
+
+Node.js v18.20.8
+PS C:\Users\USER\Downloads\Jwellary19 (2)\Jwellary19> npm run dev
+>>
+
+> rest-express@1.0.0 dev
+> cross-env NODE_ENV=development tsx server/index.ts
+
+ℹ️ Using JSON File Storage (in-memory). To use MySQL, set MYSQL_* environment variables.
+[dotenv@17.2.2] injecting env (23) from .env -- tip: ⚙️  override existing env vars with { override: true }
+✅ MySQL database connected successfully!
+[dotenv@17.2.2] injecting env (0) from .env -- tip: ⚙️  enable debug logging with { debug: true }
+✅ Session store initialized with memory store
+Razorpay initialization check: {
+  keyIdExists: true,
+  keyIdPrefix: 'rzp_live',
+  secretExists: false,
+  secretLength: undefined
+}
+⚠️  Razorpay SDK not initialized - credentials missing or invalid
+✅ Server running at http://localhost:5009
+Browserslist: browsers data (caniuse-lite) is 12 months old. Please run:
+  npx update-browserslist-db@latest
+  Why you should do it regularly: https://github.com/browserslist/update-db#readme
+10:56:12 AM [express] GET /api/auth/user 304 in 25ms :: {"success":false,"user":null,"isAuthenticated…
+10:56:12 AM [express] GET /api/auth/user 304 in 3ms :: {"success":false,"user":null,"isAuthenticated"…
+Registration attempt: { name: 'Prajwal Kadam', email: 'kadamprajwal358@gmail.com' }
+Checking for existing users...
+Registration error: Error: Access denied for user 'cybaemtechnet_Jwellery1'@'%' to database 'cybaemtechnet_Jwellery1'
+    at PromisePool.query (C:\Users\USER\Downloads\Jwellary19 (2)\Jwellary19\node_modules\mysql2\lib\promise\pool.js:36:22)
+    at MySql2PreparedQuery.execute (file:///C:/Users/USER/Downloads/Jwellary19%20(2)/Jwellary19/node_modules/drizzle-orm/mysql2/session.js:75:33)
+    at MySqlSelectBase.execute (file:///C:/Users/USER/Downloads/Jwellary19%20(2)/Jwellary19/node_modules/drizzle-orm/mysql-core/query-builders/select.js:746:27)
+    at MySqlSelectBase.then (file:///C:/Users/USER/Downloads/Jwellary19%20(2)/Jwellary19/node_modules/drizzle-orm/query-promise.js:21:17)
+    at process.processTicksAndRejections (node:internal/process/task_queues:95:5) {
+  code: 'ER_DBACCESS_DENIED_ERROR',
+  errno: 1044,
+  sql: undefined,
+  sqlState: '42000',
+  sqlMessage: "Access denied for user 'cybaemtechnet_Jwellery1'@'%' to database 'cybaemtechnet_Jwellery1'"
+}
+10:56:30 AM [express] POST /api/auth/register 500 in 3436ms :: {"success":false,"message":"Registrati…
+Registration attempt: { name: 'Prajwal Kadam', email: 'kadamprajwal358@gmail.com' }
+Checking for existing users...
+Registration error: Error: Access denied for user 'cybaemtechnet_Jwellery1'@'%' to database 'cybaemtechnet_Jwellery1'
+    at PromisePool.query (C:\Users\USER\Downloads\Jwellary19 (2)\Jwellary19\node_modules\mysql2\lib\promise\pool.js:36:22)
+    at MySql2PreparedQuery.execute (file:///C:/Users/USER/Downloads/Jwellary19%20(2)/Jwellary19/node_modules/drizzle-orm/mysql2/session.js:75:33)
+    at MySqlSelectBase.execute (file:///C:/Users/USER/Downloads/Jwellary19%20(2)/Jwellary19/node_modules/drizzle-orm/mysql-core/query-builders/select.js:746:27)
+    at MySqlSelectBase.then (file:///C:/Users/USER/Downloads/Jwellary19%20(2)/Jwellary19/node_modules/drizzle-orm/query-promise.js:21:17)
+    at process.processTicksAndRejections (node:internal/process/task_queues:95:5) {
+  code: 'ER_DBACCESS_DENIED_ERROR',
+  errno: 1044,
+  sql: undefined,
+  sqlState: '42000',
+  sqlMessage: "Access denied for user 'cybaemtechnet_Jwellery1'@'%' to database 'cybaemtechnet_Jwellery1'"
+}
+10:56:33 AM [express] POST /api/auth/register 500 in 326ms :: {"success":false,"message":"Registratio…
+Terminate batch job (Y/N)? y
+PS C:\Users\USER\Downloads\Jwellary19 (2)\Jwellary19> npm run dev
+>> 
+
+> rest-express@1.0.0 dev
+> cross-env NODE_ENV=development tsx server/index.ts
+
+
+node:internal/process/esm_loader:40
+      internalBinding('errors').triggerUncaughtException(
+                                ^
+Error [ERR_MODULE_NOT_FOUND]: Cannot find package 'bcryptjs' imported from C:\Users\USER\Downloads\Jwellary19 (2)\Jwellary19\server\auth.ts
+    at new NodeError (node:internal/errors:405:5)
+    at packageResolve (node:internal/modules/esm/resolve:916:9)
+    at moduleResolve (node:internal/modules/esm/resolve:973:20)
+    at defaultResolve (node:internal/modules/esm/resolve:1206:11)
+    at nextResolve (node:internal/modules/esm/hooks:864:28)
+    at resolveBase (file:///C:/Users/USER/Downloads/Jwellary19%20(2)/Jwellary19/node_modules/tsx/dist/esm/index.mjs?1759470022340:2:3744)
+    at resolveDirectory (file:///C:/Users/USER/Downloads/Jwellary19%20(2)/Jwellary19/node_modules/tsx/dist/esm/index.mjs?1759470022340:2:4243)
+    at resolveTsPaths (file:///C:/Users/USER/Downloads/Jwellary19%20(2)/Jwellary19/node_modules/tsx/dist/esm/index.mjs?1759470022340:2:4984)
+    at async resolve (file:///C:/Users/USER/Downloads/Jwellary19%20(2)/Jwellary19/node_modules/tsx/dist/esm/index.mjs?1759470022340:2:5355)
+    at async nextResolve (node:internal/modules/esm/hooks:864:22) {
+  code: 'ERR_MODULE_NOT_FOUND'
+}
+
+Node.js v18.20.8
+PS C:\Users\USER\Downloads\Jwellary19 (2)\Jwellary19> npm install bcryptjs
+>>
+npm warn EBADENGINE Unsupported engine {
+npm warn EBADENGINE   package: '@neondatabase/serverless@1.0.1',
+npm warn EBADENGINE   required: { node: '>=19.0.0' },
+npm warn EBADENGINE   current: { node: 'v18.20.8', npm: '10.8.2' }
+npm warn EBADENGINE }
+npm warn EBADENGINE Unsupported engine {
+npm warn EBADENGINE   package: 'cross-env@10.1.0',
+npm warn EBADENGINE   required: { node: '>=20' },
+npm warn EBADENGINE   current: { node: 'v18.20.8', npm: '10.8.2' }
+npm warn EBADENGINE }
+npm warn EBADENGINE Unsupported engine {
+npm warn EBADENGINE   package: 'react-router@7.8.0',
+npm warn EBADENGINE   required: { node: '>=20.0.0' },
+npm warn EBADENGINE   current: { node: 'v18.20.8', npm: '10.8.2' }
+npm warn EBADENGINE }
+npm warn EBADENGINE Unsupported engine {
+npm warn EBADENGINE   package: 'react-router-dom@7.8.0',
+npm warn EBADENGINE   required: { node: '>=20.0.0' },
+npm warn EBADENGINE   current: { node: 'v18.20.8', npm: '10.8.2' }
+npm warn EBADENGINE }
+
+added 1 package, and audited 681 packages in 14s
+
+82 packages are looking for funding
+  run `npm fund` for details
+
+10 vulnerabilities (3 low, 6 moderate, 1 high)
+
+To address issues that do not require attention, run:
+  npm audit fix
+
+To address all issues (including breaking changes), run:
+  npm audit fix --force
+
+Run `npm audit` for details.
+PS C:\Users\USER\Downloads\Jwellary19 (2)\Jwellary19> npm install bcryptjs
+>>
+npm warn EBADENGINE Unsupported engine {
+npm warn EBADENGINE   package: '@neondatabase/serverless@1.0.1',
+npm warn EBADENGINE   required: { node: '>=19.0.0' },
+npm warn EBADENGINE   current: { node: 'v18.20.8', npm: '10.8.2' }
+npm warn EBADENGINE }
+npm warn EBADENGINE Unsupported engine {
+npm warn EBADENGINE   package: 'cross-env@10.1.0',
+npm warn EBADENGINE   required: { node: '>=20' },
+npm warn EBADENGINE   current: { node: 'v18.20.8', npm: '10.8.2' }
+npm warn EBADENGINE }
+npm warn EBADENGINE Unsupported engine {
+npm warn EBADENGINE   package: 'react-router@7.8.0',
+npm warn EBADENGINE   required: { node: '>=20.0.0' },
+npm warn EBADENGINE   current: { node: 'v18.20.8', npm: '10.8.2' }
+npm warn EBADENGINE }
+npm warn EBADENGINE Unsupported engine {
+npm warn EBADENGINE   package: 'react-router-dom@7.8.0',
+npm warn EBADENGINE   required: { node: '>=20.0.0' },
+npm warn EBADENGINE   current: { node: 'v18.20.8', npm: '10.8.2' }
+npm warn EBADENGINE }
+
+up to date, audited 681 packages in 8s
+
+82 packages are looking for funding
+  run `npm fund` for details
+
+10 vulnerabilities (3 low, 6 moderate, 1 high)
+
+To address issues that do not require attention, run:
+  npm audit fix
+
+To address all issues (including breaking changes), run:
+  npm audit fix --force
+
+Run `npm audit` for details.
+PS C:\Users\USER\Downloads\Jwellary19 (2)\Jwellary19> npm install uuid
+>> npm install --save-dev @types/uuid
+>>
+npm warn EBADENGINE Unsupported engine {
+npm warn EBADENGINE   package: '@neondatabase/serverless@1.0.1',
+npm warn EBADENGINE   required: { node: '>=19.0.0' },
+npm warn EBADENGINE   current: { node: 'v18.20.8', npm: '10.8.2' }
+npm warn EBADENGINE }
+npm warn EBADENGINE Unsupported engine {
+npm warn EBADENGINE   package: 'cross-env@10.1.0',
+npm warn EBADENGINE   required: { node: '>=20' },
+npm warn EBADENGINE   current: { node: 'v18.20.8', npm: '10.8.2' }
+npm warn EBADENGINE }
+npm warn EBADENGINE Unsupported engine {
+npm warn EBADENGINE   package: 'react-router@7.8.0',
+npm warn EBADENGINE   required: { node: '>=20.0.0' },
+npm warn EBADENGINE   current: { node: 'v18.20.8', npm: '10.8.2' }
+npm warn EBADENGINE }
+npm warn EBADENGINE Unsupported engine {
+npm warn EBADENGINE   package: 'react-router-dom@7.8.0',
+npm warn EBADENGINE   required: { node: '>=20.0.0' },
+npm warn EBADENGINE   current: { node: 'v18.20.8', npm: '10.8.2' }
+npm warn EBADENGINE }
+
+added 2 packages, changed 1 package, and audited 683 packages in 26s
+
+83 packages are looking for funding
+  run `npm fund` for details
+
+10 vulnerabilities (3 low, 6 moderate, 1 high)
+
+To address issues that do not require attention, run:
+  npm audit fix
+
+To address all issues (including breaking changes), run:
+  npm audit fix --force
+
+Run `npm audit` for details.
+npm warn EBADENGINE Unsupported engine {
+npm warn EBADENGINE   package: '@neondatabase/serverless@1.0.1',
+npm warn EBADENGINE   required: { node: '>=19.0.0' },
+npm warn EBADENGINE   current: { node: 'v18.20.8', npm: '10.8.2' }
+npm warn EBADENGINE }
+npm warn EBADENGINE Unsupported engine {
+npm warn EBADENGINE   package: 'cross-env@10.1.0',
+npm warn EBADENGINE   required: { node: '>=20' },
+npm warn EBADENGINE   current: { node: 'v18.20.8', npm: '10.8.2' }
+npm warn EBADENGINE }
+npm warn EBADENGINE Unsupported engine {
+npm warn EBADENGINE   package: 'react-router@7.8.0',
+npm warn EBADENGINE   required: { node: '>=20.0.0' },
+npm warn EBADENGINE   current: { node: 'v18.20.8', npm: '10.8.2' }
+npm warn EBADENGINE }
+npm warn EBADENGINE Unsupported engine {
+npm warn EBADENGINE   package: 'react-router-dom@7.8.0',
+npm warn EBADENGINE   required: { node: '>=20.0.0' },
+npm warn EBADENGINE   current: { node: 'v18.20.8', npm: '10.8.2' }
+npm warn EBADENGINE }
+
+added 2 packages, changed 1 package, and audited 685 packages in 16s
+
+83 packages are looking for funding
+  run `npm fund` for details
+
+10 vulnerabilities (3 low, 6 moderate, 1 high)
+
+To address issues that do not require attention, run:
+  npm audit fix
+
+To address all issues (including breaking changes), run:
+  npm audit fix --force
+
+Run `npm audit` for details.
+PS C:\Users\USER\Downloads\Jwellary19 (2)\Jwellary19> npm run dev
+>>
+
+> rest-express@1.0.0 dev
+> cross-env NODE_ENV=development tsx server/index.ts
+
+file:///C:/Users/USER/Downloads/Jwellary19%20(2)/Jwellary19/server/auth.ts:1
+var __defProp=Object.defineProperty;var __name=(target,value)=>__defProp(target,"name",{value,configurable:true});import passport from"passport";import{Strategy as GoogleStrategy}from"passport-google-oauth20";import{Strategy as FacebookStrategy}from"passport-facebook";import session from"express-session";import MemoryStore from"memorystore";import{db}from"./db";import{users}from"@shared/schema";import{eq}from"drizzle-orm";import{verifyToken,signToken}from"./jwt-utils";import{hash,compare}from"bcryptjs";import{v4 as uuidv4}from"uuid";function configureSession(){try{const SessionStore=MemoryStore(session);const sessionStore=new SessionStore({checkPeriod:864e5,ttl:30*24*60*60*1e3});return session({secret:process.env.SESSION_SECRET,store:sessionStore,resave:false,saveUninitialized:false,name:"connect.sid",cookie:{secure:false,httpOnly:true,maxAge:30*24*60*60*1e3,sameSite:"lax"}})}catch(error){console.error("Session store error, falling back to default memory store:",error);return session({secret:process.env.SESSION_SECRET,resave:false,saveUninitialized:false,name:"connect.sid",cookie:{secure:false,httpOnly:true,maxAge:30*24*60*60*1e3,sameSite:"lax"}})}}__name(configureSession,"configureSession");function configurePassport(){if(process.env.GOOGLE_CLIENT_ID&&process.env.GOOGLE_CLIENT_SECRET){passport.use(new GoogleStrategy({clientID:process.env.GOOGLE_CLIENT_ID,clientSecret:process.env.GOOGLE_CLIENT_SECRET,callbackURL:process.env.GOOGLE_CALLBACK_URL},async(accessToken,refreshToken,profile,done)=>{try{let[user]=await db.select().from(users).where(eq(users.googleId,profile.id));if(!user){[user]=await db.select().from(users).where(eq(users.email,profile.emails?.[0]?.value||""));if(user){await db.update(users).set({googleId:profile.id,provider:"google",providerId:profile.id,profileImage:profile.photos?.[0]?.value||user.profileImage,lastLogin:new Date,updatedAt:new Date}).where(eq(users.id,user.id));[user]=await db.select().from(users).where(eq(users.id,user.id))}else{const userEmail=profile.emails?.[0]?.value||"";await db.insert(users).values({id:uuidv4(),name:profile.displayName||"Google User",email:userEmail,googleId:profile.id,provider:"google",providerId:profile.id,profileImage:profile.photos?.[0]?.value,emailVerified:true,lastLogin:new Date,createdAt:new Date,updatedAt:new Date});[user]=await db.select().from(users).where(eq(users.email,userEmail))}}else{await db.update(users).set({lastLogin:new Date,updatedAt:new Date}).where(eq(users.id,user.id));[user]=await db.select().from(users).where(eq(users.id,user.id))}return done(null,user)}catch(error){console.error("Google OAuth error:",error);return done(error,false)}}))}if(process.env.FACEBOOK_APP_ID&&process.env.FACEBOOK_APP_SECRET){passport.use(new FacebookStrategy({clientID:process.env.FACEBOOK_APP_ID,clientSecret:process.env.FACEBOOK_APP_SECRET,callbackURL:"/api/auth/facebook/callback",profileFields:["id","emails","name","picture.type(large)"]},async(accessToken,refreshToken,profile,done)=>{try{let[user]=await db.select().from(users).where(eq(users.facebookId,profile.id));if(!user){const email=profile.emails?.[0]?.value;if(email){[user]=await db.select().from(users).where(eq(users.email,email));if(user){await db.update(users).set({facebookId:profile.id,provider:"facebook",providerId:profile.id,profileImage:profile.photos?.[0]?.value||user.profileImage,lastLogin:new Date,updatedAt:new Date}).where(eq(users.id,user.id));[user]=await db.select().from(users).where(eq(users.id,user.id))}}if(!user){await db.insert(users).values({id:uuidv4(),name:profile.displayName||"Facebook User",email:email||"",facebookId:profile.id,provider:"facebook",providerId:profile.id,profileImage:profile.photos?.[0]?.value,emailVerified:true,lastLogin:new Date,createdAt:new Date,updatedAt:new Date});[user]=await db.select().from(users).where(eq(users.facebookId,profile.id))}}else{await db.update(users).set({lastLogin:new Date,updatedAt:new Date}).where(eq(users.id,user.id));[user]=await db.select().from(users).where(eq(users.id,user.id))}return done(null,user)}catch(error){console.error("Facebook OAuth error:",error);return done(error,false)}}))}passport.serializeUser((user,done)=>done(null,user.id));passport.deserializeUser(async(id,done)=>{try{const[user]=await db.select().from(users).where(eq(users.id,id));done(null,user||false)}catch(error){done(error,null)}})}__name(configurePassport,"configurePassport");async function registerUser(req,res){try{const{name,email,password}=req.body;if(!name||!email||!password){return res.status(400).json({error:"Name, email, and password required"})}const[existingUser]=await db.select().from(users).where(eq(users.email,email));if(existingUser)return res.status(400).json({error:"User already exists"});const hashedPassword=await hash(password,12);await db.insert(users).values({id:uuidv4(),name,email,password:hashedPassword,provider:"local",providerId:null,emailVerified:false,lastLogin:new Date,createdAt:new Date,updatedAt:new Date});const[newUser]=await db.select().from(users).where(eq(users.email,email));res.status(201).json({success:true,user:{id:newUser.id,name:newUser.name,email:newUser.email}})}catch(err){console.error("Registration error:",err);res.status(500).json({error:"Internal Server Error"})}}__name(registerUser,"registerUser");async function loginUser(req,res){try{const{email,password}=req.body;if(!email||!password)return res.status(400).json({error:"Email and password required"});const[user]=await db.select().from(users).where(eq(users.email,email));if(!user)return res.status(400).json({error:"Invalid credentials"});const isValid=await compare(password,user.password);if(!isValid)return res.status(400).json({error:"Invalid credentials"});const token=signToken({user_id:user.id});res.json({success:true,user:{id:user.id,name:user.name,email:user.email},token})}catch(err){console.error("Login error:",err);res.status(500).json({error:"Internal Server Error"})}}__name(loginUser,"loginUser");function setupAuth(app){app.set("trust proxy",1);app.use(configureSession());app.use(passport.initialize());app.use(passport.session());configurePassport();app.post("/api/auth/register",registerUser);app.post("/api/auth/login",loginUser);app.get("/api/auth/google",passport.authenticate("google",{scope:["profile","email"]}));app.get("/api/auth/google/callback",(req,res,next)=>{passport.authenticate("google",{failureRedirect:"/login?error=google_auth_failed"},(err,user)=>{if(err||!user)return res.redirect("/login?error=auth_failed");req.logIn(user,loginErr=>{if(loginErr)return res.redirect("/login?error=login_failed");res.redirect("/?login=success")})})(req,res,next)});app.get("/api/auth/facebook",passport.authenticate("facebook",{scope:["email"]}));app.get("/api/auth/facebook/callback",passport.authenticate("facebook",{failureRedirect:"/login?error=facebook_auth_failed"}),(req,res)=>res.redirect("/?login=success"));app.get("/api/auth/user",async(req,res)=>{try{const authHeader=req.headers.authorization;if(authHeader?.startsWith("Bearer ")){const payload=verifyToken(authHeader.substring(7));if(payload){const[user]=await db.select().from(users).where(eq(users.id,payload.user_id));if(user)return res.json({success:true,user,isAuthenticated:true})}}if(req.isAuthenticated()&&req.user)return res.json({success:true,user:req.user,isAuthenticated:true});res.json({success:false,user:null,isAuthenticated:false})}catch(err){console.error("Auth check error:",err);res.json({success:false,user:null,isAuthenticated:false})}});app.post("/api/auth/logout",(req,res)=>{req.logout(err=>{if(err)return res.status(500).json({success:false,message:"Logout failed"});req.session.destroy(err2=>{if(err2)return res.status(500).json({success:false,message:"Session destroy failed"});res.clearCookie("connect.sid");res.json({success:true,message:"Logged out successfully"})})})})}__name(setupAuth,"setupAuth");const requireAuth=__name((req,res,next)=>{if(req.isAuthenticated())return next();res.status(401).json({success:false,message:"Authentication required"})},"requireAuth");const optionalAuth=__name((req,res,next)=>next(),"optionalAuth");export{configurePassport,configureSession,loginUser,optionalAuth,registerUser,requireAuth,setupAuth};        
+                                                                                                                       
+                                                                                                                       
+                                                                                                                       
+                                                                                        ^^^^^^^^^
+SyntaxError: The requested module './jwt-utils' does not provide an export named 'signToken'
+    at ModuleJob._instantiate (node:internal/modules/esm/module_job:123:21)
+    at async ModuleJob.run (node:internal/modules/esm/module_job:191:5)
+    at async ModuleLoader.import (node:internal/modules/esm/loader:337:24)
+    at async loadESM (node:internal/process/esm_loader:34:7)
+    at async handleMainPromise (node:internal/modules/run_main:106:12)
+
+Node.js v18.20.8
+PS C:\Users\USER\Downloads\Jwellary19 (2)\Jwellary19> npm run dev
+>>
+
+> rest-express@1.0.0 dev
+> cross-env NODE_ENV=development tsx server/index.ts
+
+ℹ️ Using JSON File Storage (in-memory). To use MySQL, set MYSQL_* environment variables.
+[dotenv@17.2.2] injecting env (24) from .env -- tip: 🛠️  run anywhere with `dotenvx run -- yourcommand`
+✅ MySQL database connected successfully!
+[dotenv@17.2.2] injecting env (0) from .env -- tip: ⚙️  load multiple .env files with { path: ['.env.local', '.env'] }
+Razorpay initialization check: {
+  keyIdExists: true,
+  keyIdPrefix: 'rzp_live',
+  secretExists: false,
+  secretLength: undefined
+}
+⚠️  Razorpay SDK not initialized - credentials missing or invalid
+Re-optimizing dependencies because lockfile has changed
+✅ Server running at http://localhost:5009
+✅ WebSocket running at ws://localhost:5009
+✅ WebSocket connected with token: jYuvVVU7-RW8
+node:events:495
+      throw er; // Unhandled 'error' event
+      ^
+
+RangeError: Invalid WebSocket frame: invalid status code 11229
+    at Receiver.controlMessage (C:\Users\USER\Downloads\Jwellary19 (2)\Jwellary19\node_modules\ws\lib\receiver.js:626:30)
+    at Receiver.getData (C:\Users\USER\Downloads\Jwellary19 (2)\Jwellary19\node_modules\ws\lib\receiver.js:477:12)     
+    at Receiver.startLoop (C:\Users\USER\Downloads\Jwellary19 (2)\Jwellary19\node_modules\ws\lib\receiver.js:167:16)   
+    at Receiver._write (C:\Users\USER\Downloads\Jwellary19 (2)\Jwellary19\node_modules\ws\lib\receiver.js:94:10)       
+    at writeOrBuffer (node:internal/streams/writable:392:12)
+    at _write (node:internal/streams/writable:333:10)
+    at Writable.write (node:internal/streams/writable:337:10)
+    at Socket.socketOnData (C:\Users\USER\Downloads\Jwellary19 (2)\Jwellary19\node_modules\ws\lib\websocket.js:1355:35)
+    at Socket.emit (node:events:529:35)
+    at addChunk (node:internal/streams/readable:368:12)
+    at readableAddChunk (node:internal/streams/readable:341:9)
+    at Readable.push (node:internal/streams/readable:278:10)
+    at TCP.onStreamRead (node:internal/stream_base_commons:190:23)
+Emitted 'error' event on WebSocket instance at:
+    at Receiver.receiverOnError (C:\Users\USER\Downloads\Jwellary19 (2)\Jwellary19\node_modules\ws\lib\websocket.js:1199:15)
+    at Receiver.emit (node:events:517:28)
+    at emitErrorNT (node:internal/streams/destroy:151:8)
+    at emitErrorCloseNT (node:internal/streams/destroy:116:3)
+    at process.processTicksAndRejections (node:internal/process/task_queues:82:21) {
+  code: 'WS_ERR_INVALID_CLOSE_CODE',
+  [Symbol(status-code)]: 1002
+}
+
+Node.js v18.20.8

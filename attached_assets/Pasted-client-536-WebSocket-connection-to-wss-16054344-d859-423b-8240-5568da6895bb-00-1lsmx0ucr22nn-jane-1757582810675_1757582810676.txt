@@ -1,0 +1,31 @@
+client:536 WebSocket connection to 'wss://16054344-d859-423b-8240-5568da6895bb-00-1lsmx0ucr22nn.janeway.replit.dev/?token=Pwl5eD08RL1m' failed: 
+setupWebSocket @ client:536Understand this error
+client:536 Uncaught (in promise) SyntaxError: Failed to construct 'WebSocket': The URL 'wss://localhost:undefined/?token=Pwl5eD08RL1m' is invalid.
+    at setupWebSocket (client:536:19)
+    at fallback (client:509:16)
+    at WebSocket.<anonymous> (client:555:7)Understand this error
+api.razorpay.com/v1/checkout/public?traffic_env=production&build=cbda74008d3ba7cf8fa51cae7bd065f866e521b0&build_v1=c120135603b62ec5858a9922c450521e475ba406&checkout_v2=1&new_session=1&rzp_device_id=1.7e2fe75d3b45839c5fa46e02310f36c79ca56cd5.1757579781882.39885096&unified_session_id=RGF897i1Pyjif7&session_token=3CBAD20B1120DED38EAEE1191C5CB2DEB98581AFACD98D0B7DFBC38D6F9FB4397A6D669C4FFBCBF39CA07B13BE129241FE1658DBAADD6542BC88517B8A066776154B662A0149ABC005F2D8DBF7EF3FFAE13124FBEFE54FF27870381BCA8C8ADC86616551164780FC:1 [Intervention] Slow network is detected. See https://www.chromestatus.com/feature/5636954674692096 for more details. Fallback font will be used while loading: https://checkout-static-next.razorpay.com/build/assets/fonts/Inter-Regular.e144b7b6.woff2
+api.razorpay.com/v2/standard_checkout/preferences?key_id=rzp_live_N26qRnrQF5mIJI&session_token=3CBAD20B1120DED38EAEE1191C5CB2DEB98581AFACD98D0B7DFBC38D6F9FB4397A6D669C4FFBCBF39CA07B13BE129241FE1658DBAADD6542BC88517B8A066776154B662A0149ABC005F2D8DBF7EF3FFAE13124FBEFE54FF27870381BCA8C8ADC86616551164780FC:1  Failed to load resource: the server responded with a status of 401 (Unauthorized)Understand this error
+api.razorpay.com/v2/standard_checkout/preferences?key_id=rzp_live_N26qRnrQF5mIJI&session_token=3CBAD20B1120DED38EAEE1191C5CB2DEB98581AFACD98D0B7DFBC38D6F9FB4397A6D669C4FFBCBF39CA07B13BE129241FE1658DBAADD6542BC88517B8A066776154B662A0149ABC005F2D8DBF7EF3FFAE13124FBEFE54FF27870381BCA8C8ADC86616551164780FC:1  Failed to load resource: the server responded with a status of 401 (Unauthorized)Understand this error
+api.razorpay.com/v1/standard_checkout/preferences?key_id=rzp_live_N26qRnrQF5mIJI&session_token=3CBAD20B1120DED38EAEE1191C5CB2DEB98581AFACD98D0B7DFBC38D6F9FB4397A6D669C4FFBCBF39CA07B13BE129241FE1658DBAADD6542BC88517B8A066776154B662A0149ABC005F2D8DBF7EF3FFAE13124FBEFE54FF27870381BCA8C8ADC86616551164780FC&currency%5B0%5D=INR&qr_required=true&option_currency=INR&order_id=order_RGFCwRfyo3a0gC&amount=100&personalisation=1&_%5Bpreference_source%5D=public_page&_%5Bbuild%5D=17617192433&_%5Blibrary%5D=checkoutjs&_%5Bplatform%5D=browser&_%5Bcheckout_id%5D=RGFCrEqou8xI2W&_%5Brequest_index%5D=0:1  Failed to load resource: the server responded with a status of 401 (Unauthorized)Understand this error
+ Canvas2D: Multiple readback operations using getImageData are faster with the willReadFrequently attribute set to true. See: https://html.spec.whatwg.org/multipage/canvas.html#concept-canvas-will-read-frequently
+(anonymous) @ checkout-static-next…t-frame.modern.js:1Understand this warning
+PaymentModal.tsx:270  POST https://16054344-d859-423b-8240-5568da6895bb-00-1lsmx0ucr22nn.janeway.replit.dev/api/cod-order 500 (Internal Server Error)
+handleCODPayment @ PaymentModal.tsx:270
+callCallback2 @ chunk-PJEEZAML.js?v=be73672c:3674
+invokeGuardedCallbackDev @ chunk-PJEEZAML.js?v=be73672c:3699
+invokeGuardedCallback @ chunk-PJEEZAML.js?v=be73672c:3733
+invokeGuardedCallbackAndCatchFirstError @ chunk-PJEEZAML.js?v=be73672c:3736
+executeDispatch @ chunk-PJEEZAML.js?v=be73672c:7014
+processDispatchQueueItemsInOrder @ chunk-PJEEZAML.js?v=be73672c:7034
+processDispatchQueue @ chunk-PJEEZAML.js?v=be73672c:7043
+dispatchEventsForPlugins @ chunk-PJEEZAML.js?v=be73672c:7051
+(anonymous) @ chunk-PJEEZAML.js?v=be73672c:7174
+batchedUpdates$1 @ chunk-PJEEZAML.js?v=be73672c:18913
+batchedUpdates @ chunk-PJEEZAML.js?v=be73672c:3579
+dispatchEventForPluginEventSystem @ chunk-PJEEZAML.js?v=be73672c:7173
+dispatchEventWithEnableCapturePhaseSelectiveHydrationWithoutDiscreteEventReplay @ chunk-PJEEZAML.js?v=be73672c:5478
+dispatchEvent @ chunk-PJEEZAML.js?v=be73672c:5472
+dispatchDiscreteEvent @ chunk-PJEEZAML.js?v=be73672c:5449Understand this error
+PaymentModal.tsx:299 COD order error: Error: Failed to process COD order
+    at handleCODPayment (PaymentModal.tsx:296:15)

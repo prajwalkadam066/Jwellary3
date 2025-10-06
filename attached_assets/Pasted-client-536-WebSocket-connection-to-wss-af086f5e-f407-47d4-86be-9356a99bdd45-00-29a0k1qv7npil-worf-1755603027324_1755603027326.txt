@@ -1,0 +1,28 @@
+client:536 WebSocket connection to 'wss://af086f5e-f407-47d4-86be-9356a99bdd45-00-29a0k1qv7npil.worf.replit.dev/?token=GqgsDsF1Ytvd' failed: 
+
+client:536 Uncaught (in promise) SyntaxError: Failed to construct 'WebSocket': The URL 'wss://localhost:undefined/?token=GqgsDsF1Ytvd' is invalid.
+    at setupWebSocket (client:536:19)
+    at fallback (client:509:16)
+    at WebSocket.<anonymous> (client:555:7)
+chunk-BCXODTBQ.js?v=1d1b17a7:21549 Download the React DevTools for a better development experience: https://reactjs.org/link/react-devtools
+2
+react-router-dom.js?v=1d1b17a7:525 Uncaught Error: useNavigate() may be used only in the context of a <Router> component.
+    at OrderSuccess (OrderSuccess.tsx:6:20)
+chunk-BCXODTBQ.js?v=1d1b17a7:14030 The above error occurred in the <OrderSuccess> component:
+
+    at OrderSuccess (https://af086f5e-f407-47d4-86be-9356a99bdd45-00-29a0k1qv7npil.worf.replit.dev/src/components/OrderSuccess.tsx:23:20)
+    at Route (https://af086f5e-f407-47d4-86be-9356a99bdd45-00-29a0k1qv7npil.worf.replit.d…/home/runner/workspace/node_modules/.vite/deps/wouter.js?v=1d1b17a7:263:16)
+    at Switch (https://af086f5e-f407-47d4-86be-9356a99bdd45-00-29a0k1qv7npil.worf.replit.d…/home/runner/workspace/node_modules/.vite/deps/wouter.js?v=1d1b17a7:319:17)
+    at div
+    at CartProvider (https://af086f5e-f407-47d4-86be-9356a99bdd45-00-29a0k1qv7npil.worf.replit.dev/src/context/CartContext.tsx:96:32)
+    at FavoritesProvider (https://af086f5e-f407-47d4-86be-9356a99bdd45-00-29a0k1qv7npil.worf.replit.dev/src/context/FavoritesContext.tsx:69:37)
+    at Router (https://af086f5e-f407-47d4-86be-9356a99bdd45-00-29a0k1qv7npil.worf.replit.d…/home/runner/workspace/node_modules/.vite/deps/wouter.js?v=1d1b17a7:231:17)
+    at AuthContextProvider (https://af086f5e-f407-47d4-86be-9356a99bdd45-00-29a0k1qv7npil.worf.replit.dev/src/context/AuthContext.tsx:33:32)
+    at Auth0Provider (https://af086f5e-f407-47d4-86be-9356a99bdd45-00-29a0k1qv7npil.worf.replit.d…workspace/node_modules/.vite/deps/@auth0_auth0-react.js?v=1d1b17a7:1217:23)
+    at AuthProvider (https://af086f5e-f407-47d4-86be-9356a99bdd45-00-29a0k1qv7npil.worf.replit.dev/src/context/AuthContext.tsx:75:32)
+    at App
+
+Consider adding an error boundary to your tree to customize error handling behavior.
+Visit https://reactjs.org/link/error-boundaries to learn more about error boundaries.
+chunk-BCXODTBQ.js?v=1d1b17a7:19411 Uncaught Error: useNavigate() may be used only in the context of a <Router> component.
+    at OrderSuccess (OrderSuccess.tsx:6:20)
